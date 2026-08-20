@@ -363,4 +363,6 @@ function compararObjetosDetalles(obj1, obj2) {
     // Envía la respuesta de error con el estatus 400
     res.status(HTTP_CODIGOS._400.estatus).send(respuestaError);
   }
-}
+};
+
+//controlador uno

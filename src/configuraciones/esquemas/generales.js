@@ -1,4 +1,4 @@
-const regexPatternString = "^(?![nN][uU][lL]{2}$)\\s*\\S.*";
+ const regexPatternString = "^(?![nN][uU][lL]{2}$)\\s*\\S.*";
 const headerEsquema = {
     "type": "object",
     "properties": {
